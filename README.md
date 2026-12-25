@@ -1,6 +1,6 @@
 ### Halo, saya Zaquan Rahka 👋
 
-Saya sedang belajar pemrograman kompetitif dan algoritma menggunakan C++.
+im currently learning c++ for competitive programming
 
 - 💻 **TLX TOKI:** [zaxy](https://toki.id)
 - 📍 **Lokasi:** Indonesia
